@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Study Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right,#dbeafe,#ffffff);
+    color:#333;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:20px;
+    text-align:center;
+    position: sticky;
+    top:0;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#2563eb;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+    transform:scale(1.08);
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin:50px 0 20px;
+    font-size:35px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-top:20px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+}
+
+.quote{
+    text-align:center;
+    font-size:24px;
+    margin:50px;
+    font-style:italic;
+    color:#1e40af;
+}
+
+footer{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:35px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Study Hub</h1>
+    <p>Learn Better, Grow Better</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#tips">Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome Students!</h1>
+    <p>Your smart companion for study, motivation and success.</p>
+    <a href="#subjects" class="btn">Explore</a>
+</section>
+
+<div class="container">
+
+<section id="about">
+    <h2 class="section-title">About Smart Study Hub</h2>
+    <div class="card" style="margin:auto; width:80%;">
+        <p>
+            Smart Study Hub is a student-friendly website designed to help students
+            improve study habits, time management, health and productivity.
+            It provides study tips, a timetable, motivation and learning guidance.
+        </p>
+    </div>
+</section>
+
+<section id="subjects">
+    <h2 class="section-title">Important Subjects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Mathematics</h3>
+            <p>Practice daily and improve problem-solving skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Science</h3>
+            <p>Learn concepts through experiments and understanding.</p>
+        </div>
+
+        <div class="card">
+            <h3>English</h3>
+            <p>Improve speaking, grammar and vocabulary.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Learn coding, websites and programming skills.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="timetable">
+    <h2 class="section-title">Study Timetable</h2>
+
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Activity</th>
+        </tr>
+
+        <tr>
+            <td>4:00 PM - 5:00 PM</td>
+            <td>Homework</td>
+        </tr>
+
+        <tr>
+            <td>5:00 PM - 6:00 PM</td>
+            <td>Sports / Exercise</td>
+        </tr>
+
+        <tr>
+            <td>7:00 PM - 8:00 PM</td>
+            <td>Study Difficult Subject</td>
+        </tr>
+
+        <tr>
+            <td>8:00 PM - 9:00 PM</td>
+            <td>Revision</td>
+        </tr>
+    </table>
+</section>
+
+<section id="tips">
+    <h2 class="section-title">Study Tips</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Stay Focused</h3>
+            <p>Avoid distractions while studying.</p>
+        </div>
+
+        <div class="card">
+            <h3>Drink Water</h3>
+            <p>Keep yourself hydrated for better concentration.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sleep Well</h3>
+            <p>Take proper rest to improve memory.</p>
+        </div>
+
+    </div>
+</section>
+
+<div class="quote">
+    “Success comes to those who work hard and stay consistent.”
+</div>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="card" style="margin:auto; width:60%; text-align:center;">
+        <p><strong>Name:</strong>  ANIRUDH KAUSHIK</p>
+        <p><strong>Class:</strong> IX-D</p>
+        <p><strong>School:</strong>  MTS</p>
+    </div>
+</section>
+
+</div>
+<footer>
+    © 2026 Smart Study Hub | Skill Education Project
+</footer>
+
+</body>
+</html>
